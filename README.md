@@ -1,7 +1,7 @@
  
 ## 🛒🛍️ SalesScribe AI
 Cold email generator for services company using groq, langchain and streamlit. It allows users to input the URL of a company's careers page. The tool then extracts job listings from that page and generates personalized cold emails. These emails include relevant portfolio links sourced from a vector database, based on the specific job descriptions. 
-**Imagine a scenario:** 🔗 [Website-Link](http://65.2.6.179:8501/)
+**Imagine a scenario:** 🔗 [Website-Link]([http://15.206.133.131:8501/])
 
 - A company needs a Principal Software Engineer and is spending time and resources in the hiring process, on boarding, training etc
 - SalesScribe is Software Development company can provide a dedicated software development engineer to company. So, the business development executive (Varun) from SalesScribe is going to reach out to Nike via a cold email.
@@ -25,12 +25,12 @@ Cold email generator for services company using groq, langchain and streamlit. I
 
    Option 1: Clone via Git
    ```bash
-   git clone https://github.com/varunsainadh-116/SalesScribe-AI.git
+   git clone https://github.com/PRASHANTthm7/SalesScribe-AI.git
    ```
 
    Option 2: Clone via Docker Image
    ```commandline
-   docker pull varunsainadh/salesscribe-ai
+   docker pull PRASHANTthm7/salesscribe-ai
 
     ```
        
